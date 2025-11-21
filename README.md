@@ -83,7 +83,7 @@ Código-Fonte: O código principal está no arquivo sketch.ino.
 
 Inicie a Simulação: https://wokwi.com/projects/447841080031834113
 
-Link do video explicativo : 
+Link do video explicativo : https://youtu.be/TxufU85MrUg
 
 Teste: Interaja com os botões (GPIOs 25, 26, 27) seguindo a sequência correta (Amarelo -> Vermelho -> Verde).
 
